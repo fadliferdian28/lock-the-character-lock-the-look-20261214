@@ -3,6 +3,9 @@ import os
 # One reusable formula for keeping an animated character on model:
 # anchor sheet first, then the same identity string in every shot,
 # one voice made once, and a fixed finish. Fill the brackets once.
+# The order matters: identity is locked before any shot is made,
+# sound is locked before dialogue is timed, and the finish is a
+# fixed export recipe rather than a per-shot judgement call.
 ENTRY = (
     "LOCK IT: fill [] once, reuse verbatim.\n"
     "1 ANCHOR: [Name] sheet front/side/back+expressions=ref.png. "
